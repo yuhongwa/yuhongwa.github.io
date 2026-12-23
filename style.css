@@ -179,15 +179,10 @@ h2 {
   object-fit: contain;
 }
 
-.entry.entry-wide {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 20px;
-}
-
-.entry-wide img {
-  display: block;
+.entry figure > a {
+  display: flex;
   width: 100%;
-  height: auto;
+  height: 100%;
   cursor: zoom-in;
 }
 
